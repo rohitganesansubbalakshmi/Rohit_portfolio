@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Matrimony website preview">
+  <defs>
+    <linearGradient id="bgMatrimony" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1B2330"/>
+      <stop offset="100%" stop-color="#A6B9D3"/>
+    </linearGradient>
+    <linearGradient id="cardMatrimony" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FCF6F8"/>
+      <stop offset="100%" stop-color="#EEF3F8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" rx="42" fill="url(#bgMatrimony)"/>
+  <circle cx="1320" cy="120" r="200" fill="#C4D5F1" opacity="0.45"/>
+  <rect x="170" y="150" width="1260" height="700" rx="30" fill="url(#cardMatrimony)"/>
+
+  <rect x="220" y="210" width="1160" height="110" rx="20" fill="#EAF0F6"/>
+  <circle cx="290" cy="265" r="34" fill="#D4DCEF"/>
+  <rect x="350" y="246" width="190" height="18" rx="9" fill="#7D8FA7"/>
+  <rect x="570" y="246" width="120" height="18" rx="9" fill="#A1AFBF"/>
+  <rect x="720" y="246" width="120" height="18" rx="9" fill="#A1AFBF"/>
+  <rect x="870" y="246" width="170" height="18" rx="9" fill="#A1AFBF"/>
+  <rect x="1080" y="226" width="200" height="52" rx="16" fill="#F3D0D2"/>
+
+  <rect x="220" y="380" width="430" height="400" rx="28" fill="#F1D5DB"/>
+  <circle cx="435" cy="520" r="120" fill="#F9E7EA"/>
+  <path d="M360 610 C392 548, 484 548, 510 610 L510 660 L360 660 Z" fill="#D47A89"/>
+  <circle cx="435" cy="485" r="60" fill="#E9B3BF"/>
+
+  <rect x="700" y="380" width="660" height="140" rx="22" fill="#F8FBFF"/>
+  <rect x="742" y="420" width="180" height="18" rx="9" fill="#5E708E"/>
+  <rect x="742" y="456" width="410" height="16" rx="8" fill="#9CB0C7" opacity="0.9"/>
+
+  <rect x="700" y="560" width="320" height="220" rx="22" fill="#F8FBFF"/>
+  <rect x="740" y="595" width="150" height="18" rx="9" fill="#4776A8"/>
+  <rect x="740" y="635" width="210" height="16" rx="8" fill="#8EA7C4" opacity="0.9"/>
+  <rect x="740" y="668" width="175" height="16" rx="8" fill="#8EA7C4" opacity="0.75"/>
+
+  <rect x="1040" y="560" width="320" height="220" rx="22" fill="#DDEAFB"/>
+  <rect x="1080" y="595" width="155" height="18" rx="9" fill="#466A9B"/>
+  <rect x="1080" y="635" width="200" height="16" rx="8" fill="#7D97BA" opacity="0.9"/>
+  <rect x="1080" y="668" width="165" height="16" rx="8" fill="#7D97BA" opacity="0.75"/>
+  <circle cx="1235" cy="687" r="38" fill="#F4D8DE"/>
+
+  <text x="190" y="924" font-size="72" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#EFF5FB">Elegant profile matching</text>
+</svg>

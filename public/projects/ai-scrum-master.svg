@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="AI scrum master assistant preview">
+  <defs>
+    <linearGradient id="bgAi" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1A1322"/>
+      <stop offset="100%" stop-color="#6A4CB0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" rx="42" fill="url(#bgAi)"/>
+  <rect x="170" y="145" width="1260" height="710" rx="30" fill="#170F1E" opacity="0.7"/>
+
+  <rect x="240" y="220" width="440" height="570" rx="26" fill="#2B2335"/>
+  <circle cx="390" cy="340" r="100" fill="#CFB7FF"/>
+  <path d="M344 340 Q390 294, 436 340 Q390 392, 344 340 Z" fill="#F2E7FF"/>
+  <rect x="315" y="500" width="170" height="22" rx="11" fill="#D7C9FF"/>
+  <rect x="315" y="545" width="235" height="18" rx="9" fill="#B8A1E1" opacity="0.8"/>
+  <rect x="315" y="585" width="210" height="18" rx="9" fill="#B8A1E1" opacity="0.7"/>
+  <rect x="315" y="625" width="180" height="18" rx="9" fill="#B8A1E1" opacity="0.6"/>
+
+  <rect x="740" y="220" width="640" height="260" rx="26" fill="#2A2138"/>
+  <rect x="780" y="260" width="250" height="22" rx="11" fill="#D9C0FF"/>
+  <rect x="780" y="305" width="325" height="18" rx="9" fill="#A89CC8" opacity="0.8"/>
+  <rect x="780" y="338" width="285" height="18" rx="9" fill="#A89CC8" opacity="0.7"/>
+  <rect x="1102" y="256" width="214" height="118" rx="20" fill="#D7BCFF"/>
+  <path d="M1156 326 L1195 286 L1230 332 L1260 304" stroke="#3C2A4F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <rect x="740" y="520" width="640" height="270" rx="26" fill="#2A2138"/>
+  <rect x="780" y="560" width="180" height="18" rx="9" fill="#D6BAFF"/>
+  <rect x="780" y="602" width="290" height="16" rx="8" fill="#B69EE3" opacity="0.8"/>
+  <rect x="780" y="636" width="248" height="16" rx="8" fill="#B69EE3" opacity="0.68"/>
+  <rect x="1115" y="560" width="200" height="110" rx="18" fill="#E6D6FF"/>
+  <path d="M1150 610 H1285" stroke="#564271" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1150 645 H1230" stroke="#A48DD3" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="1168" cy="610" r="9" fill="#7A5AB9"/>
+  <circle cx="1235" cy="610" r="9" fill="#7A5AB9"/>
+
+  <text x="190" y="922" font-size="72" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#F2E9FF">AI sprint coordination</text>
+</svg>
