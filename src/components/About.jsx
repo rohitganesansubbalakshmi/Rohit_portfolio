@@ -40,7 +40,7 @@ export default function About() {
               className="mt-8 space-y-5 text-lg leading-relaxed text-mist"
             >
               <p>
-                Every product G. S. Rohit builds starts as a design decision, not
+                Every product Rohit G.S. builds starts as a design decision, not
                 a technical one. Design thinking shapes the structure; development
                 turns it into something real; AI and automation make it work
                 harder than a static interface ever could.

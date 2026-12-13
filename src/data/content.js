@@ -6,7 +6,7 @@
 // ---------------------------------------------------------------------------
 
 export const profile = {
-  name: 'G. S. Rohit',
+  name: 'Rohit G.S.',
   role: 'Full-Stack Developer • AI/ML Developer • UI/UX Designer • AI Automation Developer',
   email: 'rohitganesansubbalakshmi@gmail.com',
   github: 'https://github.com/rohitganesansubbalakshmi',
@@ -184,14 +184,6 @@ export const projects = [
       'A repeatable workflow that turns raw page content into organized, reviewable SEO keyword data.',
   },
 ]
-
-// Smaller, more experimental work — kept lightweight, no fabricated names.
-export const experiments = {
-  title: 'AI / Automation Experiments',
-  description:
-    'Smaller, ongoing experiments across AI and automation tooling — used to test ideas before they become full projects.',
-  tags: ['AI', 'LangChain', 'LangGraph', 'Qdrant', 'APIs', 'Automation'],
-}
 
 // Visually secondary — never framed as academic or education work.
 export const hardwareProjects = [

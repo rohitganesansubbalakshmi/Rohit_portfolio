@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import NodeMark from './NodeMark.jsx'
 import ProjectMockup from './ProjectMockup.jsx'
 import ProjectModal from './ProjectModal.jsx'
-import { projects, experiments } from '../data/content.js'
+import { projects } from '../data/content.js'
 
 // Asymmetric spans so the grid doesn't read as a uniform card kit.
 const spans = ['lg:col-span-7', 'lg:col-span-5', 'lg:col-span-5', 'lg:col-span-7']
@@ -73,32 +73,6 @@ export default function Projects() {
               </button>
             </motion.article>
           ))}
-
-          {/* Lightweight experiments teaser — not a full case study */}
-          <motion.div
-            initial={{ opacity: 0, y: 28 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="col-span-1 rounded-2xl border border-dashed border-line p-6 sm:p-8 lg:col-span-12"
-          >
-            <h3 className="font-display text-xl font-medium text-bone">
-              {experiments.title}
-            </h3>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-mist">
-              {experiments.description}
-            </p>
-            <div className="mt-5 flex flex-wrap gap-2">
-              {experiments.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full border border-line px-3 py-1 text-xs text-mist"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
-          </motion.div>
         </div>
       </div>
 

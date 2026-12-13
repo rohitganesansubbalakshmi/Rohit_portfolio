@@ -26,23 +26,23 @@ export default function Navbar() {
         <a
           href="#top"
           className="group flex items-center gap-3.5 transition-colors hover:text-brass"
-          aria-label="G. S. Rohit — home"
+          aria-label="G.S.Rohit — home"
         >
           <span
             className="grid h-12 w-12 place-items-center rounded-xl border border-brass/60 bg-[radial-gradient(circle_at_top,_rgba(211,163,84,0.18),_rgba(20,18,25,0.62)_52%,_rgba(20,18,25,0.9))] shadow-[0_0_0_1px_rgba(211,163,84,0.12)]"
             aria-hidden="true"
           >
-            <span className="font-display text-[0.76rem] tracking-[0.24em] text-bone">GS</span>
+            <span className="font-display text-[0.76rem] tracking-[0.24em] text-bone">GSR</span>
           </span>
 
           <span className="flex flex-col leading-none">
-            <span className="font-display text-[1.12rem] tracking-[0.2em] text-bone uppercase">
-              G.S.
+            <span className="font-display text-base tracking-[0.12em] text-bone">
+              G.S.Rohit
             </span>
             <span className="mt-1.5 flex items-center gap-2">
               <span className="h-px w-4 bg-brass/80" />
               <span className="text-[0.54rem] uppercase tracking-[0.34em] text-mist/75">
-                Rohit
+                Portfolio
               </span>
             </span>
           </span>

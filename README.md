@@ -1,4 +1,4 @@
-# G. S. Rohit — Portfolio
+# G.S.Rohit — Portfolio
 
 A React portfolio site. Built with Vite, React, Tailwind CSS and Framer Motion.
 
@@ -101,9 +101,33 @@ src/
 
 ## Deploying
 
-Run `npm run build`, then upload the `dist/` folder — or connect the repo to
-Netlify or Vercel, which detect Vite automatically (build command
-`npm run build`, publish directory `dist`).
+### Deploy with Vercel
+
+1. Push this repository to GitHub.
+2. Sign in to [Vercel](https://vercel.com), choose **Add New → Project**, and
+   import the repository.
+3. Use the Vite defaults: build command `npm run build` and output directory
+   `dist`. Deploy the project and use the provided `*.vercel.app` address, or
+   connect a custom domain in **Project Settings → Domains**.
+4. Open the live URL and check that the page and contact section work.
+
+Netlify works too: import the repository and use build command
+`npm run build` with publish directory `dist`.
+
+### Help search engines find the site
+
+The page title, description, social sharing tags and Person structured data are
+in `index.html`. Once deployed on your final domain:
+
+1. Add the site in [Google Search Console](https://search.google.com/search-console)
+   and complete domain verification.
+2. Use **URL Inspection** to request indexing of the homepage.
+3. Keep your name and services consistent across the site, LinkedIn and GitHub,
+   and link those profiles back to your portfolio.
+
+Indexing can take days or weeks. These steps improve discoverability but cannot
+guarantee the first search result; ranking depends on the exact search phrase,
+competition and the site's reputation over time.
 
 ## Accessibility and motion
 
