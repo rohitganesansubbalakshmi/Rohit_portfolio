@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rohit.com/sitemap.xml
+Sitemap: https://rohit-portfolio-xi-ruby.vercel.app/sitemap.xml
