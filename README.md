@@ -117,13 +117,24 @@ Netlify works too: import the repository and use build command
 ### Help search engines find the site
 
 The page title, description, social sharing tags and Person structured data are
-in `index.html`. Once deployed on your final domain:
+in `index.html`. The canonical URL, structured data, `public/robots.txt` and
+`public/sitemap.xml` currently use the Vercel URL shown above. If you connect a
+custom domain, update those URLs to the final HTTPS domain consistently before
+deploying. Then:
 
 1. Add the site in [Google Search Console](https://search.google.com/search-console)
-   and complete domain verification.
-2. Use **URL Inspection** to request indexing of the homepage.
-3. Keep your name and services consistent across the site, LinkedIn and GitHub,
-   and link those profiles back to your portfolio.
+   and verify ownership. The Google verification meta tag is in `index.html`;
+   use the exact token Search Console provides if it asks for HTML-tag
+   verification.
+2. In Search Console, open **Sitemaps** and submit
+   `https://your-domain.example/sitemap.xml`, replacing the example with the
+   live domain. Check that the sitemap is read without errors.
+3. Use **URL Inspection** for the homepage, run **Test Live URL**, and request
+   indexing once the deployed page is accessible and the canonical URL is
+   correct.
+4. Check **Pages** in Search Console over the following days for crawl or
+   indexing issues. Keep your name and services consistent across the site,
+   LinkedIn and GitHub, and link those profiles back to your portfolio.
 
 Indexing can take days or weeks. These steps improve discoverability but cannot
 guarantee the first search result; ranking depends on the exact search phrase,
